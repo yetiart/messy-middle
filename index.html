@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Der Messy Middle der Geschäftsmodellinnovation</title>
+  <meta name="description" content="Ein 1-Tages-Bootcamp für Innovations-, Strategie- und Transformationsteams, die aus Workshops, Piloten und Aktivität belastbare Stop/Pivot/Scale-Entscheidungen machen wollen." />
+  <style>
+    :root {
+      --orange:#f26a21; --orange-dark:#d94a1e; --amber:#f7a51c; --navy:#102033;
+      --navy-soft:#24364b; --cream:#fff4df; --cream-2:#fff9ee; --line:rgba(16,32,51,.14);
+      --red:#d94a2b; --green:#5a8f38; --white:#fff; --shadow:0 18px 50px rgba(16,32,51,.12);
+      --radius-lg:28px; --radius-md:18px; --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--navy);background:var(--cream-2);line-height:1.5;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+    .hero{min-height:760px;color:var(--white);background:linear-gradient(90deg,rgba(220,73,22,.96) 0%,rgba(239,103,25,.88) 42%,rgba(248,156,28,.42) 100%),url("hero-background.png") right center/cover no-repeat,linear-gradient(135deg,#df4a18 0%,#f26a21 45%,#f7a51c 100%);position:relative;overflow:hidden}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:28px}.logo{font-weight:900;line-height:.85;letter-spacing:-.04em;font-size:22px;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:rgba(255,255,255,.88)}.nav-cta{padding:12px 18px;border-radius:999px;background:var(--white);color:var(--orange-dark);box-shadow:0 8px 24px rgba(91,42,0,.16)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.76fr);min-height:620px;align-items:center;gap:48px;padding:40px 0 88px}
+    .eyebrow{display:inline-flex;padding:8px 14px;border:1px solid rgba(255,255,255,.32);border-radius:999px;background:rgba(255,255,255,.12);font-size:14px;font-weight:750;margin-bottom:24px}
+    h1{font-size:clamp(44px,6vw,74px);line-height:.98;letter-spacing:-.06em;margin:0 0 24px;max-width:760px}
+    .hero p{max-width:650px;font-size:clamp(18px,2vw,22px);line-height:1.45;color:rgba(255,255,255,.94);margin:0 0 20px}.hero-note{display:block;font-size:15px;color:rgba(255,255,255,.82);margin-bottom:34px;max-width:620px}
+    .actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:15px 22px;font-weight:800;transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer;font-size:16px}
+    .btn-primary{background:var(--white);color:var(--orange-dark);box-shadow:0 14px 38px rgba(89,35,0,.22)}.btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 46px rgba(89,35,0,.26)}.btn-secondary{color:var(--white);padding-left:0;gap:10px}
+    .hero-visual-card{min-height:460px;border-radius:var(--radius-lg);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
+    section{padding:78px 0}.section-tight{padding:58px 0}.diagnosis{background:var(--cream-2);border-bottom:1px solid var(--line)}
+    .split{display:grid;grid-template-columns:.9fr 1fr;gap:64px;align-items:start}h2{font-size:clamp(30px,3vw,44px);line-height:1.05;letter-spacing:-.04em;margin:0 0 18px}.lead{font-size:18px;color:var(--navy-soft);max-width:680px;margin:0}
+    .decision-list{display:grid;gap:16px;padding-top:8px}.decision-item{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);box-shadow:0 8px 30px rgba(16,32,51,.04);font-weight:760}
+    .icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;font-weight:900}.red{background:var(--red)}.amber{background:var(--amber)}.green{background:var(--green)}
+    .diagnosis-line{margin-top:36px;padding:22px 28px;border-radius:var(--radius-md);background:var(--navy);color:#fff;font-size:18px;font-weight:750;text-align:center}.center{text-align:center}
+    .cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:26px;box-shadow:0 14px 42px rgba(16,32,51,.06);text-align:left;min-height:190px}.card h3{margin:18px 0 8px;font-size:18px;line-height:1.15;letter-spacing:-.02em}.card p{margin:0;color:var(--navy-soft);font-size:15px}
+    .decisions{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.decision-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.decision-card{border-radius:var(--radius-lg);padding:30px;color:#fff;min-height:260px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.decision-card::after{content:"";position:absolute;right:-40px;bottom:-70px;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.12)}.decision-card h3{margin:18px 0 10px;font-size:30px;letter-spacing:-.04em}.decision-card p{margin:0;font-size:18px;color:rgba(255,255,255,.92)}.stop{background:linear-gradient(145deg,#dc4a25,#b8311f)}.pivot{background:linear-gradient(145deg,#f49a18,#e46d13)}.scale{background:linear-gradient(145deg,#6ea342,#4b7d31)}.badge{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:26px;font-weight:900}
+    .format-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.fact{background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:22px;font-weight:800;display:flex;align-items:center;gap:12px;justify-content:center;box-shadow:0 10px 30px rgba(16,32,51,.04)}.result{text-align:center;margin-top:22px;color:var(--navy-soft);font-size:17px}
+    .cta-panel{background:var(--cream);border:1px solid rgba(217,74,30,.22);border-radius:var(--radius-lg);padding:38px;display:grid;grid-template-columns:.75fr 1fr;gap:34px;box-shadow:var(--shadow)}.cta-panel p{color:var(--navy-soft);margin:0 0 24px;font-size:17px}
+    form{display:grid;gap:12px}.form-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}input,textarea{width:100%;padding:14px 15px;border:1px solid rgba(16,32,51,.18);border-radius:12px;background:#fff;color:var(--navy);font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 4px rgba(242,106,33,.12)}textarea{min-height:88px;resize:vertical}.form-submit{justify-self:start;background:var(--orange-dark);color:#fff;margin-top:4px}
+    .footer{padding:30px 0;background:#fff;border-top:1px solid var(--line)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;font-weight:800}.footer span{color:var(--orange-dark)}
+    @media(max-width:920px){.hero{min-height:auto;background:linear-gradient(180deg,rgba(220,73,22,.98) 0%,rgba(239,103,25,.93) 58%,rgba(248,156,28,.56) 100%),url("hero-background.png") right bottom/950px auto no-repeat,linear-gradient(135deg,#df4a18 0%,#f26a21 45%,#f7a51c 100%)}.nav-links{display:none}.hero-grid,.split,.cta-panel{grid-template-columns:1fr}.hero-grid{padding-bottom:180px}.hero-visual-card{display:none}.cards-4,.decision-cards,.format-grid{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}}
+    @media(max-width:620px){.wrap{width:min(100% - 28px,var(--max))}.hero-grid{padding:28px 0 160px}h1{font-size:42px}.hero p{font-size:17px}section{padding:54px 0}.cards-4,.decision-cards,.format-grid{grid-template-columns:1fr}.cta-panel{padding:24px}.footer-inner{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a class="logo" href="#top">DER<br>MESSY<br>MIDDLE</a>
+        <div class="nav-links">
+          <a href="#fuer-wen">Für wen?</a><a href="#ergebnis">Ergebnis</a><a href="#entscheidung">Entscheidung</a><a href="#format">Format</a><a class="nav-cta" href="#anfrage">Bootcamp anfragen</a>
+        </div>
+      </nav>
+      <div class="hero-grid" id="top">
+        <div>
+          <div class="eyebrow">1-Tages-Bootcamp · reale Initiative · klare Entscheidung</div>
+          <h1>Der Messy Middle der Geschäftsmodellinnovation</h1>
+          <p>Ein 1-Tages-Bootcamp für Innovations-, Strategie- und Transformationsteams, die aus Workshops, Piloten und Aktivität belastbare Lernfortschritte und klare Stop/Pivot/Scale-Entscheidungen machen wollen.</p>
+          <span class="hero-note">Für Teams mit einer realen Initiative. Nicht für allgemeine Methodenschulung.</span>
+          <div class="actions"><a class="btn btn-primary" href="#anfrage">Bootcamp anfragen</a><a class="btn btn-secondary" href="#format">Ablauf ansehen →</a></div>
+        </div>
+        <div class="hero-visual-card" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="diagnosis" id="fuer-wen">
+      <div class="wrap">
+        <div class="split">
+          <div><h2>Wenn viel passiert, aber wenig entschieden wird</h2><p class="lead">Viele Unternehmen investieren in Workshops, Sprints, Piloten und Präsentationen. Es entsteht Bewegung. Es entstehen Artefakte. Es entstehen neue Optionen. Was häufig fehlt, ist der Moment, in dem aus Aktivität eine belastbare Entscheidung wird.</p></div>
+          <div class="decision-list">
+            <div class="decision-item"><span class="icon red">×</span><span>Stoppen, weil zentrale Annahmen nicht halten?</span></div>
+            <div class="decision-item"><span class="icon amber">↗</span><span>Pivotieren, weil die Evidenz in eine andere Richtung zeigt?</span></div>
+            <div class="decision-item"><span class="icon green">↟</span><span>Skalieren, weil Nutzen, Zahlungsbereitschaft und Geschäftsmodell zusammenpassen?</span></div>
+          </div>
+        </div>
+        <div class="diagnosis-line">Der Messy Middle ist nicht das Problem. Das Problem ist, ihn ohne klare Entscheidungskriterien zu durchlaufen.</div>
+      </div>
+    </section>
+    <section id="ergebnis"><div class="wrap"><div class="center"><h2>Nach dem Bootcamp hat dein Team</h2></div><div class="cards-4">
+      <article class="card"><span class="icon amber">⌕</span><h3>Kritische Annahmen</h3><p>Die zentralen Unsicherheiten werden sichtbar und priorisiert.</p></article>
+      <article class="card"><span class="icon amber">↔</span><h3>Stop / Pivot / Scale</h3><p>Klare Entscheidungskriterien statt Interpretationsspielraum.</p></article>
+      <article class="card"><span class="icon red">●</span><h3>Executive Storyline</h3><p>Eine klare Logik für Führung, Steering Committee oder Board.</p></article>
+      <article class="card"><span class="icon green">□</span><h3>30/60-Tage-Plan</h3><p>Ein Experimentplan mit nächsten Schritten und Verantwortlichkeiten.</p></article>
+    </div></div></section>
+    <section class="decisions" id="entscheidung"><div class="wrap"><div class="center"><h2>Die zentrale Entscheidung</h2></div><div class="decision-cards">
+      <article class="decision-card stop"><div class="badge">×</div><h3>Stoppen</h3><p>Wir beenden, was nicht trägt.</p></article>
+      <article class="decision-card pivot"><div class="badge">↗</div><h3>Pivotieren</h3><p>Wir ändern Richtung und Annahmen.</p></article>
+      <article class="decision-card scale"><div class="badge">↟</div><h3>Skalieren</h3><p>Wir verdoppeln, was Wirkung zeigt.</p></article>
+    </div></div></section>
+    <section id="format"><div class="wrap"><div class="center"><h2>Format</h2></div><div class="format-grid">
+      <div class="fact">◷ 1 Tag</div><div class="fact">👥 5–12 Personen</div><div class="fact">▣ Vor Ort oder remote</div><div class="fact">⚑ Reale Initiative</div>
+    </div><p class="result"><strong>Ergebnis:</strong> Entscheidungsgrundlage plus 30/60-Tage-Experimentplan.</p></div></section>
+    <section class="section-tight" id="anfrage"><div class="wrap"><div class="cta-panel">
+      <div><h2>Bootcamp für eigene Initiative anfragen</h2><p>Schick mir ein paar Angaben zu deiner Initiative. Ich melde mich mit Rückfragen und einem Vorschlag für das passende Format.</p><a class="btn btn-primary" href="mailto:yetiart@hotmail.com?subject=Anfrage%20Messy%20Middle%20Bootcamp">Direkt per E-Mail anfragen</a></div>
+      <form action="#" method="post"><div class="form-row"><input name="name" placeholder="Name" autocomplete="name" /><input name="company" placeholder="Unternehmen" autocomplete="organization" /><input name="role" placeholder="Rolle" /></div><input name="email" type="email" placeholder="E-Mail" autocomplete="email" /><textarea name="initiative" placeholder="Welche Initiative soll bearbeitet werden?"></textarea><textarea name="decision" placeholder="Welche Entscheidung steht aktuell an?"></textarea><input name="timeframe" placeholder="Gewünschter Zeitraum" /><button class="btn form-submit" type="submit">Anfrage senden</button></form>
+    </div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><strong>Wichtiger als die Idee ist der Weg.</strong><div>Weniger Aktivität. <span>Mehr Lernen.</span> Klarere Entscheidungen.</div></div></footer>
+</body>
+</html>
